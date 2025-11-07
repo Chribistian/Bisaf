@@ -9,7 +9,7 @@ public class H1_main {
 		double guthaben, monEingang;
 		int rating;
 		boolean warhnhinweis, negativ;
-		double betragVomGuthaben;
+		double betragVomGuthaben = 0;
 		
 		
 		//Beispielwerte
@@ -38,7 +38,7 @@ public class H1_main {
 			}else{ rating -= 1;
 			}
 			
-			
+	//		System.out.println(rating);
 		}
 		
 	}
